@@ -92,10 +92,6 @@ Powerful Linux-based computer built on a high-performance ARM CPU, with Ethernet
 * [flipperone-debug-probe](https://github.com/flipperdevices/flipperone-debug-probe)
 * [flipperone-mechanics](https://github.com/flipperdevices/flipperone-mechanics)
 
-## User Interface (UI)
-
-* [flipperone-ui](https://github.com/flipperdevices/flipperone-ui)
-
 ## FlipCTL
 
 * [flipctl](https://github.com/flipperdevices/flipctl)
