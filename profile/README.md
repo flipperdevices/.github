@@ -68,12 +68,16 @@ A pocket-size multi-tool for interacting with NFC, RFID, Sub-GHz radio and remot
         src="/profile/flipper_one_wb.png">
 </picture>
 
-Powerful Linux-based computer built on a high-performance ARM CPU, with Ethernet, Wi-Fi, 5G, M.2 expansion, local LLM support in a rugged form factor.
+Open Linux multi-tool based on a powerful ARM processor. Network toolkit with built-in Wi-Fi 6E and Gigabit Ethernet. Expandable via M.2 modules: 5G cellular modem, SDR radio and more.
 
 
 ## How to join development
 
-⚠️ Flipper One is under active development. Please read the **[Developer Portal](https://docs.flipper.net/one)** before exploring the repositories.
+### 📖 Read the docs →  **[Developer Portal](https://docs.flipper.net/one)**
+
+⚠️ Flipper One is under active development. Please read the docs before exploring the repositories. It is the main source of documentation, how-to guides, and the Getting Started guide for everyone contributing to Flipper One.
+
+Developer Portal sources: [flipperone-docs](https://github.com/flipperdevices/flipperone-docs)
 
 ## Linux & Rockchip Software
 
@@ -94,16 +98,11 @@ Powerful Linux-based computer built on a high-performance ARM CPU, with Ethernet
 
 ## FlipCTL
 
-* [flipctl](https://github.com/flipperdevices/flipctl)
-* [flipctl-fonts](https://github.com/flipperdevices/flipctl-fonts)
+* [flipctl](https://github.com/flipperdevices/flipctl) — lightweight GUI framework for Flipper One
 
 ## Test & Validation
 
 * [flipperone-testing](https://github.com/flipperdevices/flipperone-testing)
-
-## Docs
-
-* [flipperone-docs](https://github.com/flipperdevices/flipperone-docs)
 
     </td>
   </tr>
